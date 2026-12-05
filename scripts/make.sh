@@ -58,6 +58,12 @@ CUSTOM_LS_PATH=""
 
 ACTIVE_BUILD_PID=""
 
+# Roomservice (Lineage dependency fetcher) must never touch this tree:
+# all repos are local, an auto `repo sync` on a failed product lookup
+# would reset local device/vendor work. Dry-run = log only, no manifest
+# writes, no sync.
+export ROOMSERVICE_DRYRUN=true
+
 SAFE_EXIT_REQUESTED=false
 SAFE_EXIT_CODE=0
 
@@ -296,6 +302,14 @@ if [ "$FORCE_LUNCH" = true ] || [[ "${TARGET_PRODUCT:-}" != *"$DEVICE_CODE"* ]] 
             echo -e "${CLR_YELLOW}    evolution_-version не найден, пробуем evolution_ без версии...${CLR_RESET}"
             lunch "$FALLBACK_LUNCH_2"
         fi
+    fi
+    # Fail fast: a lineage lunch without LINEAGE_BUILD means board config
+    # (incl. lineageVarsPlugin) is silently skipped and the build dies much
+    # later in Soong with "unknown variable". Never continue in that state.
+    if [[ "$PRIMARY_LUNCH" == lineage_* && -z "${LINEAGE_BUILD:-}" ]]; then
+        echo -e "${CLR_RED}❌ Lunch не выставил LINEAGE_BUILD (TARGET_PRODUCT=${TARGET_PRODUCT:-<empty>}).${CLR_RESET}"
+        echo -e "${CLR_RED}   Прерываю до сборки: иначе Soong упадёт с 'unknown variable'. Проверь наличие продукта и перезапусти с -l.${CLR_RESET}"
+        if [[ "${BASH_SOURCE[0]}" != "${0}" ]]; then return 1; else exit 1; fi
     fi
 fi
 
