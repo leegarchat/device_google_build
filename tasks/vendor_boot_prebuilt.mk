@@ -49,6 +49,23 @@ ifeq ($(_FOX_DEVICE),)
 _FOX_DEVICE := $(strip $(firstword $(subst -, ,$(word 2,$(subst _, ,$(TARGET_PRODUCT))))))
 endif
 _FOX_LGZ := $(_FOX_DIR)/touch/$(_FOX_DEVICE).lgz
+# Supported device <=> touch archive present (the Pixel pool). The binary
+# itself rejects unknown devices, so on other trees (e.g. peridot) the
+# override below must stay OFF and the stock vendor_boot recipe applies.
+# Explicit bound: bootsmasher stitches the recovery into vendor_boot, a
+# layout compatible ONLY with Pixel 6 - Pixel 11 series. Pool membership
+# is this list (not the touch/ dir contents): newer generations must be
+# added here consciously after compatibility is verified.
+_FOX_PIXEL_6_11 := \
+    bluejay oriole raven \
+    cheetah panther lynx \
+    felix tangorpro \
+    shiba husky akita \
+    tokay caiman komodo tegu comet \
+    blazer frankel mustang rango \
+    cubs grizzly kodiak stallion yogi
+_FOX_SUPPORTED := $(filter $(_FOX_PIXEL_6_11),$(_FOX_DEVICE))
+_FOX_SUPPORTED := $(if $(_FOX_SUPPORTED),$(wildcard $(_FOX_LGZ)))
 # --device only when we know the codename; --inject-lgz only when the
 # archive exists (wildcard is empty otherwise, keeping stock touch path).
 _FOX_DEV_ARGS := $(if $(_FOX_DEVICE),--device $(_FOX_DEVICE))
@@ -63,6 +80,8 @@ _FOX_LGZ_ARGS := $(if $(wildcard $(_FOX_LGZ)),--inject-lgz $(_FOX_LGZ))
 # bootconfig, AVBTOOL) are merged from the original rule automatically;
 # only the Fox tools are added here. Do NOT touch the source tree here
 # (siso sandbox is read-only): read inputs, write only $@ / $@.fox / log.
+# Pixel-pool only (see _FOX_SUPPORTED above): other devices keep stock.
+ifdef _FOX_SUPPORTED
 ifeq ($(BOARD_AVB_ENABLE),true)
 $(INSTALLED_VENDOR_BOOTIMAGE_TARGET): $(_FOX_BIN) $(_FOX_PAYLOAD)
 	$(call pretty,"Target vendor_boot image (OrangeFox): $@")
@@ -121,5 +140,6 @@ $(BUILT_TARGET_FILES_PACKAGE): $(_FOX_TF_STAMP)
 ifdef INTERNAL_OTA_PACKAGE_TARGET
 $(INTERNAL_OTA_PACKAGE_TARGET): $(_FOX_TF_STAMP)
 endif
+endif # _FOX_SUPPORTED
 
 endif # INSTALLED_VENDOR_BOOTIMAGE_TARGET
