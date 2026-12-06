@@ -68,6 +68,242 @@
         }
       ],
       "maintainer": "LeeGarChat",
+      "banner": "https://github.com/leegarchat/device_google_build/blob/lineage-24.0-leegar-evox/pics/evox_05.12.png?raw=true",
+      "tag": "WildKSU Next",
+      "id": "EvolutionX-17.0-20261206-akita-12.5-Unofficial",
+      "buildtype": "user",
+      "version": "EvolutionX 12.4",
+      "filename": "EvolutionX-17.0-20261206-akita-12.5-Unofficial.zip",
+      "timestamp": 1796547903,
+      "md5": "0afa5c8844f31644abbc6105d0c02cf7",
+      "sha256": "f5070da6e847dd786cc20493116e66e4f99ded3e9f8bd0897ebc24746f94dc7b",
+      "size": 3210053648,
+      "os_sdk_level": 37,
+      "os_patch_level": "2026-11-01",
+      "download": "https://github.com/leegarchat/device_google_build/releases/download/EvolutionX-17.0-20261206-akita-12.5-Unofficial-120055-WildKSU_Next/EvolutionX-17.0-20261206-akita-12.5-Unofficial.zip.part00",
+      "parts": [
+        {
+          "name": "EvolutionX-17.0-20261206-akita-12.5-Unofficial.zip.part00",
+          "url": "https://github.com/leegarchat/device_google_build/releases/download/EvolutionX-17.0-20261206-akita-12.5-Unofficial-120055-WildKSU_Next/EvolutionX-17.0-20261206-akita-12.5-Unofficial.zip.part00",
+          "size": 1288490188,
+          "sha256": "b4ecb28391597120eb9a02f570174babab93edd686359c17b14ecc63ac55d8c1"
+        },
+        {
+          "name": "EvolutionX-17.0-20261206-akita-12.5-Unofficial.zip.part01",
+          "url": "https://github.com/leegarchat/device_google_build/releases/download/EvolutionX-17.0-20261206-akita-12.5-Unofficial-120055-WildKSU_Next/EvolutionX-17.0-20261206-akita-12.5-Unofficial.zip.part01",
+          "size": 1288490188,
+          "sha256": "17eaf7c6804d160361767471ee99b866148bcde954d283e4133f4b97d7e622a7"
+        },
+        {
+          "name": "EvolutionX-17.0-20261206-akita-12.5-Unofficial.zip.part02",
+          "url": "https://github.com/leegarchat/device_google_build/releases/download/EvolutionX-17.0-20261206-akita-12.5-Unofficial-120055-WildKSU_Next/EvolutionX-17.0-20261206-akita-12.5-Unofficial.zip.part02",
+          "size": 633073272,
+          "sha256": "007fadc4a2596e200fb1bf10ad36dfc5261ad268276601cbabd99a988530f130"
+        }
+      ]
+    },
+    {
+      "changelog_url": "https://github.com/leegarchat/device_google_build/raw/refs/heads/lineage-24.0-leegar-evox/docs/en/CHANGELOG.md",
+      "links": [
+        {
+          "title": "Source zuma",
+          "url": "https://github.com/leegarchat/android_device_google_zuma/tree/lineage-24.0-leegar-evox-cp3a",
+          "icon": "github"
+        },
+        {
+          "title": "Source shusky",
+          "url": "https://github.com/leegarchat/android_device_google_akita/tree/lineage-24.0-leegar-evox-cp3a",
+          "icon": "github"
+        },
+        {
+          "title": "Source shiba",
+          "url": "https://github.com/leegarchat/proprietary_vendor_google_akita/tree/lineage-24.0-leegar-evox-cp3a",
+          "icon": "github"
+        },
+        {
+          "title": "Mirror GDrive",
+          "url": "https://drive.google.com/drive/folders/1E-8YBzicBkoNegPhUj2szhTrL81-OnPD?usp=drive_link",
+          "icon": "mirror"
+        }
+      ],
+      "maintainer": "LeeGarChat",
+      "banner": "https://github.com/leegarchat/device_google_build/blob/lineage-24.0-leegar-evox/pics/evox_05.12.png?raw=true",
+      "tag": "WildKSU Baka",
+      "id": "EvolutionX-17.0-20261206-akita-12.5-Unofficial",
+      "buildtype": "user",
+      "version": "EvolutionX 12.4",
+      "filename": "EvolutionX-17.0-20261206-akita-12.5-Unofficial.zip",
+      "timestamp": 1796546054,
+      "md5": "4796b2ffb4d9eb787b6929815a809468",
+      "sha256": "f39997f254a281f39703ca5898f76cd06fb4142c42d6fe052312e6ab8334a75f",
+      "size": 3210049979,
+      "os_sdk_level": 37,
+      "os_patch_level": "2026-11-01",
+      "download": "https://github.com/leegarchat/device_google_build/releases/download/EvolutionX-17.0-20261206-akita-12.5-Unofficial-113017-WildKSU_Baka/EvolutionX-17.0-20261206-akita-12.5-Unofficial.zip.part00",
+      "parts": [
+        {
+          "name": "EvolutionX-17.0-20261206-akita-12.5-Unofficial.zip.part00",
+          "url": "https://github.com/leegarchat/device_google_build/releases/download/EvolutionX-17.0-20261206-akita-12.5-Unofficial-113017-WildKSU_Baka/EvolutionX-17.0-20261206-akita-12.5-Unofficial.zip.part00",
+          "size": 1288490188,
+          "sha256": "9b25e24165dc4c0f15d8cf10ba5375b2311f27f920375087e9e145f6cc9e54db"
+        },
+        {
+          "name": "EvolutionX-17.0-20261206-akita-12.5-Unofficial.zip.part01",
+          "url": "https://github.com/leegarchat/device_google_build/releases/download/EvolutionX-17.0-20261206-akita-12.5-Unofficial-113017-WildKSU_Baka/EvolutionX-17.0-20261206-akita-12.5-Unofficial.zip.part01",
+          "size": 1288490188,
+          "sha256": "a19b8f06b98a72126bb11dfce3be4791f92166d37c121f4c6bfb637f74c5ad1f"
+        },
+        {
+          "name": "EvolutionX-17.0-20261206-akita-12.5-Unofficial.zip.part02",
+          "url": "https://github.com/leegarchat/device_google_build/releases/download/EvolutionX-17.0-20261206-akita-12.5-Unofficial-113017-WildKSU_Baka/EvolutionX-17.0-20261206-akita-12.5-Unofficial.zip.part02",
+          "size": 633069603,
+          "sha256": "6cf037da2ee41ffea80b8a91043ffc41355d315cbca088e78a16bff0135b32d9"
+        }
+      ]
+    },
+    {
+      "changelog_url": "https://github.com/leegarchat/device_google_build/raw/refs/heads/lineage-24.0-leegar-evox/docs/en/CHANGELOG.md",
+      "links": [
+        {
+          "title": "Source zuma",
+          "url": "https://github.com/leegarchat/android_device_google_zuma/tree/lineage-24.0-leegar-evox-cp3a",
+          "icon": "github"
+        },
+        {
+          "title": "Source shusky",
+          "url": "https://github.com/leegarchat/android_device_google_akita/tree/lineage-24.0-leegar-evox-cp3a",
+          "icon": "github"
+        },
+        {
+          "title": "Source shiba",
+          "url": "https://github.com/leegarchat/proprietary_vendor_google_akita/tree/lineage-24.0-leegar-evox-cp3a",
+          "icon": "github"
+        },
+        {
+          "title": "Mirror GDrive",
+          "url": "https://drive.google.com/drive/folders/1E-8YBzicBkoNegPhUj2szhTrL81-OnPD?usp=drive_link",
+          "icon": "mirror"
+        }
+      ],
+      "maintainer": "LeeGarChat",
+      "banner": "https://github.com/leegarchat/device_google_build/blob/lineage-24.0-leegar-evox/pics/evox_05.12.png?raw=true",
+      "tag": "Blu Spark Next",
+      "id": "EvolutionX-17.0-20261206-akita-12.5-Unofficial",
+      "buildtype": "user",
+      "version": "EvolutionX 12.4",
+      "filename": "EvolutionX-17.0-20261206-akita-12.5-Unofficial.zip",
+      "timestamp": 1796544098,
+      "md5": "c61211b3fe7c73a19eefbdb1a23e834d",
+      "sha256": "1e6be0f486adf18af9164d3dbe5e84c90c04ff5ac659be2d2926d171f457b407",
+      "size": 3210495831,
+      "os_sdk_level": 37,
+      "os_patch_level": "2026-11-01",
+      "download": "https://github.com/leegarchat/device_google_build/releases/download/EvolutionX-17.0-20261206-akita-12.5-Unofficial-105756-Blu_Spark_Next/EvolutionX-17.0-20261206-akita-12.5-Unofficial.zip.part00",
+      "parts": [
+        {
+          "name": "EvolutionX-17.0-20261206-akita-12.5-Unofficial.zip.part00",
+          "url": "https://github.com/leegarchat/device_google_build/releases/download/EvolutionX-17.0-20261206-akita-12.5-Unofficial-105756-Blu_Spark_Next/EvolutionX-17.0-20261206-akita-12.5-Unofficial.zip.part00",
+          "size": 1288490188,
+          "sha256": "83cd0c8536ff6cf13bd65ac4cb412a5e2bc3f602d720c41b21917bd911a02b54"
+        },
+        {
+          "name": "EvolutionX-17.0-20261206-akita-12.5-Unofficial.zip.part01",
+          "url": "https://github.com/leegarchat/device_google_build/releases/download/EvolutionX-17.0-20261206-akita-12.5-Unofficial-105756-Blu_Spark_Next/EvolutionX-17.0-20261206-akita-12.5-Unofficial.zip.part01",
+          "size": 1288490188,
+          "sha256": "43dd0b28f09bf72b4256cf11e5d706b80e44198e09e4d5959a09503ea9509c26"
+        },
+        {
+          "name": "EvolutionX-17.0-20261206-akita-12.5-Unofficial.zip.part02",
+          "url": "https://github.com/leegarchat/device_google_build/releases/download/EvolutionX-17.0-20261206-akita-12.5-Unofficial-105756-Blu_Spark_Next/EvolutionX-17.0-20261206-akita-12.5-Unofficial.zip.part02",
+          "size": 633515455,
+          "sha256": "ab4fe5d3bec69e7c97a2051d30816f66736370a5796fbc00436d35fe998a1fe5"
+        }
+      ]
+    },
+    {
+      "changelog_url": "https://github.com/leegarchat/device_google_build/raw/refs/heads/lineage-24.0-leegar-evox/docs/en/CHANGELOG.md",
+      "links": [
+        {
+          "title": "Source zuma",
+          "url": "https://github.com/leegarchat/android_device_google_zuma/tree/lineage-24.0-leegar-evox-cp3a",
+          "icon": "github"
+        },
+        {
+          "title": "Source shusky",
+          "url": "https://github.com/leegarchat/android_device_google_akita/tree/lineage-24.0-leegar-evox-cp3a",
+          "icon": "github"
+        },
+        {
+          "title": "Source shiba",
+          "url": "https://github.com/leegarchat/proprietary_vendor_google_akita/tree/lineage-24.0-leegar-evox-cp3a",
+          "icon": "github"
+        },
+        {
+          "title": "Mirror GDrive",
+          "url": "https://drive.google.com/drive/folders/1E-8YBzicBkoNegPhUj2szhTrL81-OnPD?usp=drive_link",
+          "icon": "mirror"
+        }
+      ],
+      "maintainer": "LeeGarChat",
+      "banner": "https://github.com/leegarchat/device_google_build/blob/lineage-24.0-leegar-evox/pics/evox_05.12.png?raw=true",
+      "tag": "Kernel Non-Root",
+      "id": "EvolutionX-17.0-20261206-akita-12.5-Unofficial",
+      "buildtype": "user",
+      "version": "EvolutionX 12.4",
+      "filename": "EvolutionX-17.0-20261206-akita-12.5-Unofficial.zip",
+      "timestamp": 1796542101,
+      "md5": "4fb16067dc28a946ba34823167da2c96",
+      "sha256": "acd1f66dcc2a7c2cc0c947f6b95c16e948583b615973099b3a8400981a576afa",
+      "size": 3209286167,
+      "os_sdk_level": 37,
+      "os_patch_level": "2026-11-01",
+      "download": "https://github.com/leegarchat/device_google_build/releases/download/EvolutionX-17.0-20261206-akita-12.5-Unofficial-102439-Kernel_Non-Root/EvolutionX-17.0-20261206-akita-12.5-Unofficial.zip.part00",
+      "parts": [
+        {
+          "name": "EvolutionX-17.0-20261206-akita-12.5-Unofficial.zip.part00",
+          "url": "https://github.com/leegarchat/device_google_build/releases/download/EvolutionX-17.0-20261206-akita-12.5-Unofficial-102439-Kernel_Non-Root/EvolutionX-17.0-20261206-akita-12.5-Unofficial.zip.part00",
+          "size": 1288490188,
+          "sha256": "d0eabd06e0cc3ad81272f26be79d4484e01e05c885db46135a06aa3bd34b77a4"
+        },
+        {
+          "name": "EvolutionX-17.0-20261206-akita-12.5-Unofficial.zip.part01",
+          "url": "https://github.com/leegarchat/device_google_build/releases/download/EvolutionX-17.0-20261206-akita-12.5-Unofficial-102439-Kernel_Non-Root/EvolutionX-17.0-20261206-akita-12.5-Unofficial.zip.part01",
+          "size": 1288490188,
+          "sha256": "a2be226328744ac7b460694cd8f48418220abab56b7b5033bcb926f257d38a01"
+        },
+        {
+          "name": "EvolutionX-17.0-20261206-akita-12.5-Unofficial.zip.part02",
+          "url": "https://github.com/leegarchat/device_google_build/releases/download/EvolutionX-17.0-20261206-akita-12.5-Unofficial-102439-Kernel_Non-Root/EvolutionX-17.0-20261206-akita-12.5-Unofficial.zip.part02",
+          "size": 632305791,
+          "sha256": "fca6b4ae43e6453d6c90c4222b436581d426cf0894cdd57d01a44c862ec9bc44"
+        }
+      ]
+    },
+    {
+      "changelog_url": "https://github.com/leegarchat/device_google_build/raw/refs/heads/lineage-24.0-leegar-evox/docs/en/CHANGELOG.md",
+      "links": [
+        {
+          "title": "Source zuma",
+          "url": "https://github.com/leegarchat/android_device_google_zuma/tree/lineage-24.0-leegar-evox-cp3a",
+          "icon": "github"
+        },
+        {
+          "title": "Source shusky",
+          "url": "https://github.com/leegarchat/android_device_google_akita/tree/lineage-24.0-leegar-evox-cp3a",
+          "icon": "github"
+        },
+        {
+          "title": "Source shiba",
+          "url": "https://github.com/leegarchat/proprietary_vendor_google_akita/tree/lineage-24.0-leegar-evox-cp3a",
+          "icon": "github"
+        },
+        {
+          "title": "Mirror GDrive",
+          "url": "https://drive.google.com/drive/folders/1E-8YBzicBkoNegPhUj2szhTrL81-OnPD?usp=drive_link",
+          "icon": "mirror"
+        }
+      ],
+      "maintainer": "LeeGarChat",
       "banner": "https://github.com/leegarchat/device_google_build/blob/lineage-24.0-leegar-evox/pics/evox_26.11.png?raw=true",
       "tag": "WildKSU Next",
       "id": "EvolutionX-17.0-20261127-akita-12.4-Unofficial",

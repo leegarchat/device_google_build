@@ -5,8 +5,10 @@
 `Guide v1 · 2026-10-14 · ROM 12.3`
 
 Unofficial EvolutionX (Android 17) for Pixel 8 / 8 Pro / 8a.
-User build, GApps inside. The ROM zip already contains OrangeFox + WildKSU —
-you still need OrangeFox once to flash it the first time.
+User build, GApps inside. Drive zips are the unrooted base (no root inside);
+rooted kernel flavors come via the built-in OTA updater or GitHub split
+releases → [Links](LINKS.md#rom-downloads).
+You still need OrangeFox once to flash it the first time.
 
 <details>
 <summary>⚠️ Read first — this erases your phone</summary>
@@ -28,7 +30,7 @@ you still need OrangeFox once to flash it the first time.
 - **Sun boost + saturation** — hardware brightness and color controls.
 - **Heat profiles** — 5 Tensor modes, switch in seconds, per game.
 - **SIM toggles** — VoLTE, Wi-Fi calling, VoNR, Cross-SIM, 5G thresholds.
-- **Ready out of box** — OrangeFox in `vendor_boot`, WildKSU kernel, Face Unlock works with banking apps.
+- **Ready out of box** — OrangeFox in `vendor_boot`, Face Unlock works with banking apps. Root is optional, pick a kernel flavor.
 
 </details>
 
@@ -73,8 +75,8 @@ Each has its own download folder. → [Links](LINKS.md)
 ## Update — dirty (12.x → new build, no wipe)
 
 - Sideload the new zip over the old build. No Format needed.
-- If you unrooted via stock `boot`, the update re-roots (WildKSU is in the ROM) —
-  re-flash stock boot after updating if you want to stay unrooted.
+- Flavor matters: the Drive base is unrooted, KSU flavors are rooted.
+  The updater offers every flavor, so just pick yours on update.
 
 Magisk is optional: flash stock `boot` first (KernelSU is default, they conflict).
 
@@ -115,7 +117,8 @@ Magisk is optional: flash stock `boot` first (KernelSU is default, they conflict
   and type its name, or drag & drop the file into the terminal window
   after typing each command (the full path pastes itself).
   May need doing twice to stick.
-- **Banking / Wallet / work apps?** → The ROM is rooted by default (WildKSU).
+- **Banking / Wallet / work apps?** → The Drive base is unrooted; only
+  the KSU kernel flavors carry root.
   Face Unlock itself works with banking login, but **root can trip detection**
   in banking, Wallet or Intune. Need zero risk? Go unrooted (stock boot block above).
 - **Back to stock + relock?** → Flash factory images, then `fastboot flashing lock`.
@@ -135,7 +138,7 @@ Magisk is optional: flash stock `boot` first (KernelSU is default, they conflict
 - **`vendor_boot`** — partition where recovery lives on Pixel 8.
 - **Sideload** — sending the zip from PC (`adb sideload`) to recovery.
 - **Slots A/B** — two system copies; update goes to the idle one.
-- **WildKSU / KernelSU / reSukiSU** — root variants. You get WildKSU by default.
+- **WildKSU / KernelSU / reSukiSU** — root variants, one per kernel flavor. The Drive base has none.
 - **GApps** — Google apps/services, already inside. Flash nothing extra.
 - **Format Data vs wipe** — format erases everything incl. photos; wipe doesn't.
 - **MD5** — file fingerprint. Mismatch = broken download.

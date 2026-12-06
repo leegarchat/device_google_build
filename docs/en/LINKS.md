@@ -7,10 +7,61 @@
 
 ## ROM downloads
 
+- Since 12.4 (27/11/2026) the Drive folders hold the **unrooted base**
+  full zips only. Rooted kernel flavors are NOT on Drive.
+- Rooted flavors (Blu Spark Next, WildKSU Baka, WildKSU Next) come two ways:
+  - **OTA** — the built-in LeeGarUpdater offers them as regular updates;
+  - **Manual** — split parts on the [GitHub releases page](https://github.com/leegarchat/device_google_build/releases):
+    download ALL `*.zip.part*` of your flavor into one folder and join them
+    (`cat *.zip.part* > rom.zip` on Linux/macOS,
+    `copy /b *.zip.part* rom.zip` on Windows), then verify the sha256.
 - Common folder (all builds): [Drive](https://drive.google.com/drive/folders/160d3KGHPnkksmYJ_ztDXOLXkXkl_jZj-)
 - Pixel 8 (shiba): [Drive](https://drive.google.com/drive/u/0/folders/1rG6jMRvROnTLtYhW9chQGumz4N9EXS1d)
 - Pixel 8 Pro (husky): [Drive](https://drive.google.com/drive/u/0/folders/1MbWiD6qDToeayp57L9kmYm_T3t6GtbFs)
 - Pixel 8a (akita): [Drive](https://drive.google.com/drive/u/0/folders/1AvlY2_DihuRyUFKse1qi6EtZ3_WzuOj-)
+
+<details>
+<summary>Split ZIP — how to join parts from GitHub</summary>
+
+> Download ALL parts of YOUR build into one separate folder. Do not rename
+> them (~4 GB free space required). Never mix parts of different builds
+> in one folder.
+
+**Android / Linux / macOS**
+
+1. Open a terminal (Termux or MT Manager terminal on Android, Terminal on
+   PC) and go to the exact folder with the parts:
+   `cd /sdcard/Download/<your-folder>`
+   (Tip: in MT Manager you can open the terminal directly inside the folder).
+2. Join (replace `<your-build>` with your exact filename from the release page):
+   `cat <your-build>.zip.part* > <your-build>.zip`
+   Example:
+   `cat EvolutionX-17.0-20261205-shiba-12.5-Unofficial.zip.part* > EvolutionX-17.0-20261205-shiba-12.5-Unofficial.zip`
+3. Verify (must match the `.sha256sum` from the release):
+   `sha256sum <your-build>.zip`
+
+**Windows (CMD)**
+
+1. Put all parts of YOUR build into one separate folder, open CMD there
+   (or type `cmd` in the Explorer address bar).
+2. Join (replace `<your-build>` with your exact filename from the release page):
+   `copy /b <your-build>.zip.part* <your-build>.zip`
+   Example:
+   `copy /b EvolutionX-17.0-20261205-shiba-12.5-Unofficial.zip.part* EvolutionX-17.0-20261205-shiba-12.5-Unofficial.zip`
+3. Verify: `certutil -hashfile <your-build>.zip SHA256`
+
+Hash mismatch = broken part. Re-download it — do NOT flash!
+
+**FAQ**
+
+- Parts are in Download but Termux can't see them? Run `termux-setup-storage`
+  first — files appear in `~/storage/downloads` (or use MT Manager's
+  terminal directly inside that folder).
+- Shiba / husky / akita? Download the flavor of YOUR device.
+- Where to flash? The joined `rom.zip` goes to OrangeFox (Install) or
+  `adb sideload`.
+
+</details>
 
 ## Stock boot (unroot)
 

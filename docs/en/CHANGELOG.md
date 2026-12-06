@@ -5,6 +5,34 @@
 > One section per build, newest on top. A new build = new section here,
 > old ones stay untouched.
 
+## 12.5 — 06/12/2026
+
+- **PEP addon: Flash Notify is off by default** — fixed the code-side
+  default so a fresh install no longer blinks until you enable it
+- **Base synced to the latest EvolutionX sources (uprev to 12.5)**
+- **Themes avalanche**: ColorOS experience page (mobile icons, Dynamic
+  Island, shade, volume parts), Liquid Glass page with live preview,
+  volume panel styles with preview, new QS panel styles (One UI,
+  Harmony, MyUI, ColorOS shade), new **shade layout setting**
+  (split/combined) + shade blur switch, media seek-bar style picker
+- **DynamicBar / Dynamic Island**: lyrics settings with translation
+  language, Dynamic Island mode toggle, status glow and lock-screen
+  switches, cards over the cutout
+- **Lockscreen**: Blackhole screen-off animation, clock styles keyed by
+  stable id
+- **Weather (OmniJaws) reworked**: hourly/daily tabs, precipitation
+  chance and amount, Open-Meteo geocoding search, failure reasons,
+  provider fixes
+- **Settings**: volume steps extended to ring and notifications,
+  SIM PIN scramble layout, face-down detection toggle, clipboard
+  auto-clear moved to Secure, navbar/QS and udfps fixes
+- **SystemUI**: keep Now Playing above keyguard indications, online
+  boot-animation catalog
+- **Kernels**: same 4 flavors as 12.4 (Blu Spark Next, WildKSU Baka,
+  WildKSU Next, Stock Non-root)
+- **Full upstream list**: day-by-day EvoX source changes —
+  [Evolution-X/changelog/cnb](https://github.com/Evolution-X/changelog/tree/cnb/changelogs)
+
 ## 12.4 — 27/11/2026
 
 - **ROM**: synced with the latest sources

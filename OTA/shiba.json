@@ -68,6 +68,242 @@
         }
       ],
       "maintainer": "LeeGarChat",
+      "banner": "https://github.com/leegarchat/device_google_build/blob/lineage-24.0-leegar-evox/pics/evox_05.12.png?raw=true",
+      "tag": "WildKSU Next",
+      "id": "EvolutionX-17.0-20261205-shiba-12.5-Unofficial",
+      "buildtype": "user",
+      "version": "EvolutionX 12.4",
+      "filename": "EvolutionX-17.0-20261205-shiba-12.5-Unofficial.zip",
+      "timestamp": 1796502320,
+      "md5": "c6abe68dafe14fce328a6259bf758542",
+      "sha256": "932a11d1c2b6c1fd8acbbb983feab955e75eaaad3b267bb0c594c1c2fb021fb9",
+      "size": 3219996791,
+      "os_sdk_level": 37,
+      "os_patch_level": "2026-11-01",
+      "download": "https://github.com/leegarchat/device_google_build/releases/download/EvolutionX-17.0-20261205-shiba-12.5-Unofficial-232105-WildKSU_Next/EvolutionX-17.0-20261205-shiba-12.5-Unofficial.zip.part00",
+      "parts": [
+        {
+          "name": "EvolutionX-17.0-20261205-shiba-12.5-Unofficial.zip.part00",
+          "url": "https://github.com/leegarchat/device_google_build/releases/download/EvolutionX-17.0-20261205-shiba-12.5-Unofficial-232105-WildKSU_Next/EvolutionX-17.0-20261205-shiba-12.5-Unofficial.zip.part00",
+          "size": 1288490188,
+          "sha256": "df086806fb0265cef09a0e8d612684f209780a0b9cb429b19f8f330f000d541a"
+        },
+        {
+          "name": "EvolutionX-17.0-20261205-shiba-12.5-Unofficial.zip.part01",
+          "url": "https://github.com/leegarchat/device_google_build/releases/download/EvolutionX-17.0-20261205-shiba-12.5-Unofficial-232105-WildKSU_Next/EvolutionX-17.0-20261205-shiba-12.5-Unofficial.zip.part01",
+          "size": 1288490188,
+          "sha256": "db4f3f666f77c38fadd55542095b3eac7a8f8a0f1bae88e35026113e287f9975"
+        },
+        {
+          "name": "EvolutionX-17.0-20261205-shiba-12.5-Unofficial.zip.part02",
+          "url": "https://github.com/leegarchat/device_google_build/releases/download/EvolutionX-17.0-20261205-shiba-12.5-Unofficial-232105-WildKSU_Next/EvolutionX-17.0-20261205-shiba-12.5-Unofficial.zip.part02",
+          "size": 643016415,
+          "sha256": "9ab3acec838443039ee4088764abf1913cd4b24093bdd0194370c56067f2b1b5"
+        }
+      ]
+    },
+    {
+      "changelog_url": "https://github.com/leegarchat/device_google_build/raw/refs/heads/lineage-24.0-leegar-evox/docs/en/CHANGELOG.md",
+      "links": [
+        {
+          "title": "Source zuma",
+          "url": "https://github.com/leegarchat/android_device_google_zuma/tree/lineage-24.0-leegar-evox-cp3a",
+          "icon": "github"
+        },
+        {
+          "title": "Source shusky",
+          "url": "https://github.com/leegarchat/android_device_google_shusky/tree/lineage-24.0-leegar-evox-cp3a",
+          "icon": "github"
+        },
+        {
+          "title": "Source shiba",
+          "url": "https://github.com/leegarchat/proprietary_vendor_google_shiba/tree/lineage-24.0-leegar-evox-cp3a",
+          "icon": "github"
+        },
+        {
+          "title": "Mirror GDrive",
+          "url": "https://drive.google.com/drive/folders/1rG6jMRvROnTLtYhW9chQGumz4N9EXS1d?usp=drive_link",
+          "icon": "mirror"
+        }
+      ],
+      "maintainer": "LeeGarChat",
+      "banner": "https://github.com/leegarchat/device_google_build/blob/lineage-24.0-leegar-evox/pics/evox_05.12.png?raw=true",
+      "tag": "WildKSU Baka",
+      "id": "EvolutionX-17.0-20261205-shiba-12.5-Unofficial",
+      "buildtype": "user",
+      "version": "EvolutionX 12.4",
+      "filename": "EvolutionX-17.0-20261205-shiba-12.5-Unofficial.zip",
+      "timestamp": 1796500548,
+      "md5": "83a91085654db9075dd4ff20f1ea26af",
+      "sha256": "aebb40411fc7660a695f50cd2d9e5ea25c230cf570581d43bfe2252327b6a968",
+      "size": 3219992787,
+      "os_sdk_level": 37,
+      "os_patch_level": "2026-11-01",
+      "download": "https://github.com/leegarchat/device_google_build/releases/download/EvolutionX-17.0-20261205-shiba-12.5-Unofficial-225126-WildKSU_Baka/EvolutionX-17.0-20261205-shiba-12.5-Unofficial.zip.part00",
+      "parts": [
+        {
+          "name": "EvolutionX-17.0-20261205-shiba-12.5-Unofficial.zip.part00",
+          "url": "https://github.com/leegarchat/device_google_build/releases/download/EvolutionX-17.0-20261205-shiba-12.5-Unofficial-225126-WildKSU_Baka/EvolutionX-17.0-20261205-shiba-12.5-Unofficial.zip.part00",
+          "size": 1288490188,
+          "sha256": "b676600623e8e8cf37836ec4c22367b0c6f4d85bed13466ec8cbcbcbf59806a6"
+        },
+        {
+          "name": "EvolutionX-17.0-20261205-shiba-12.5-Unofficial.zip.part01",
+          "url": "https://github.com/leegarchat/device_google_build/releases/download/EvolutionX-17.0-20261205-shiba-12.5-Unofficial-225126-WildKSU_Baka/EvolutionX-17.0-20261205-shiba-12.5-Unofficial.zip.part01",
+          "size": 1288490188,
+          "sha256": "d1e7f691eaf537891a01755726c05565afad909a787322520e68985151de5023"
+        },
+        {
+          "name": "EvolutionX-17.0-20261205-shiba-12.5-Unofficial.zip.part02",
+          "url": "https://github.com/leegarchat/device_google_build/releases/download/EvolutionX-17.0-20261205-shiba-12.5-Unofficial-225126-WildKSU_Baka/EvolutionX-17.0-20261205-shiba-12.5-Unofficial.zip.part02",
+          "size": 643012411,
+          "sha256": "fa90ed2bdb0169b7562543978b602fe446ca53e9438e6fc4aa05c11700319d84"
+        }
+      ]
+    },
+    {
+      "changelog_url": "https://github.com/leegarchat/device_google_build/raw/refs/heads/lineage-24.0-leegar-evox/docs/en/CHANGELOG.md",
+      "links": [
+        {
+          "title": "Source zuma",
+          "url": "https://github.com/leegarchat/android_device_google_zuma/tree/lineage-24.0-leegar-evox-cp3a",
+          "icon": "github"
+        },
+        {
+          "title": "Source shusky",
+          "url": "https://github.com/leegarchat/android_device_google_shusky/tree/lineage-24.0-leegar-evox-cp3a",
+          "icon": "github"
+        },
+        {
+          "title": "Source shiba",
+          "url": "https://github.com/leegarchat/proprietary_vendor_google_shiba/tree/lineage-24.0-leegar-evox-cp3a",
+          "icon": "github"
+        },
+        {
+          "title": "Mirror GDrive",
+          "url": "https://drive.google.com/drive/folders/1rG6jMRvROnTLtYhW9chQGumz4N9EXS1d?usp=drive_link",
+          "icon": "mirror"
+        }
+      ],
+      "maintainer": "LeeGarChat",
+      "banner": "https://github.com/leegarchat/device_google_build/blob/lineage-24.0-leegar-evox/pics/evox_05.12.png?raw=true",
+      "tag": "Blu Spark Next",
+      "id": "EvolutionX-17.0-20261205-shiba-12.5-Unofficial",
+      "buildtype": "user",
+      "version": "EvolutionX 12.4",
+      "filename": "EvolutionX-17.0-20261205-shiba-12.5-Unofficial.zip",
+      "timestamp": 1796498756,
+      "md5": "8dec51071851f980b5d42159cde15a54",
+      "sha256": "d871e326a5c97846692c7b29e59f73197f8caabbfb809f3c82d2eba37306b537",
+      "size": 3220438805,
+      "os_sdk_level": 37,
+      "os_patch_level": "2026-11-01",
+      "download": "https://github.com/leegarchat/device_google_build/releases/download/EvolutionX-17.0-20261205-shiba-12.5-Unofficial-222130-Blu_Spark_Next/EvolutionX-17.0-20261205-shiba-12.5-Unofficial.zip.part00",
+      "parts": [
+        {
+          "name": "EvolutionX-17.0-20261205-shiba-12.5-Unofficial.zip.part00",
+          "url": "https://github.com/leegarchat/device_google_build/releases/download/EvolutionX-17.0-20261205-shiba-12.5-Unofficial-222130-Blu_Spark_Next/EvolutionX-17.0-20261205-shiba-12.5-Unofficial.zip.part00",
+          "size": 1288490188,
+          "sha256": "87e10864dfb05d2db0c57ca17a0b68fdff5604c8205ff5374fd46e3a94e56d7a"
+        },
+        {
+          "name": "EvolutionX-17.0-20261205-shiba-12.5-Unofficial.zip.part01",
+          "url": "https://github.com/leegarchat/device_google_build/releases/download/EvolutionX-17.0-20261205-shiba-12.5-Unofficial-222130-Blu_Spark_Next/EvolutionX-17.0-20261205-shiba-12.5-Unofficial.zip.part01",
+          "size": 1288490188,
+          "sha256": "ab15d229ec74fe0688fac432193b610dcc04d3aa80475f6fddc6842823eca558"
+        },
+        {
+          "name": "EvolutionX-17.0-20261205-shiba-12.5-Unofficial.zip.part02",
+          "url": "https://github.com/leegarchat/device_google_build/releases/download/EvolutionX-17.0-20261205-shiba-12.5-Unofficial-222130-Blu_Spark_Next/EvolutionX-17.0-20261205-shiba-12.5-Unofficial.zip.part02",
+          "size": 643458429,
+          "sha256": "04624e49a94773cd676f051ffb1b89a5a7c312c42d82037516508371765d3d4f"
+        }
+      ]
+    },
+    {
+      "changelog_url": "https://github.com/leegarchat/device_google_build/raw/refs/heads/lineage-24.0-leegar-evox/docs/en/CHANGELOG.md",
+      "links": [
+        {
+          "title": "Source zuma",
+          "url": "https://github.com/leegarchat/android_device_google_zuma/tree/lineage-24.0-leegar-evox-cp3a",
+          "icon": "github"
+        },
+        {
+          "title": "Source shusky",
+          "url": "https://github.com/leegarchat/android_device_google_shusky/tree/lineage-24.0-leegar-evox-cp3a",
+          "icon": "github"
+        },
+        {
+          "title": "Source shiba",
+          "url": "https://github.com/leegarchat/proprietary_vendor_google_shiba/tree/lineage-24.0-leegar-evox-cp3a",
+          "icon": "github"
+        },
+        {
+          "title": "Mirror GDrive",
+          "url": "https://drive.google.com/drive/folders/1rG6jMRvROnTLtYhW9chQGumz4N9EXS1d?usp=drive_link",
+          "icon": "mirror"
+        }
+      ],
+      "maintainer": "LeeGarChat",
+      "banner": "https://github.com/leegarchat/device_google_build/blob/lineage-24.0-leegar-evox/pics/evox_05.12.png?raw=true",
+      "tag": "Kernel Non-Root",
+      "id": "EvolutionX-17.0-20261205-shiba-12.5-Unofficial",
+      "buildtype": "user",
+      "version": "EvolutionX 12.4",
+      "filename": "EvolutionX-17.0-20261205-shiba-12.5-Unofficial.zip",
+      "timestamp": 1796496854,
+      "md5": "aff3d264c282f5a48fdb2482acab6b9e",
+      "sha256": "bfee5d6b7fc235133d2718ec89bac772ce43058a6a417255d71b692c5686ef58",
+      "size": 3219228804,
+      "os_sdk_level": 37,
+      "os_patch_level": "2026-11-01",
+      "download": "https://github.com/leegarchat/device_google_build/releases/download/EvolutionX-17.0-20261205-shiba-12.5-Unofficial-215004-Kernel_Non-Root/EvolutionX-17.0-20261205-shiba-12.5-Unofficial.zip.part00",
+      "parts": [
+        {
+          "name": "EvolutionX-17.0-20261205-shiba-12.5-Unofficial.zip.part00",
+          "url": "https://github.com/leegarchat/device_google_build/releases/download/EvolutionX-17.0-20261205-shiba-12.5-Unofficial-215004-Kernel_Non-Root/EvolutionX-17.0-20261205-shiba-12.5-Unofficial.zip.part00",
+          "size": 1288490188,
+          "sha256": "90097f5c8e2d77f770c2bec4fb216f5cb972fae3013f3c5c4c2c0f65023dae8c"
+        },
+        {
+          "name": "EvolutionX-17.0-20261205-shiba-12.5-Unofficial.zip.part01",
+          "url": "https://github.com/leegarchat/device_google_build/releases/download/EvolutionX-17.0-20261205-shiba-12.5-Unofficial-215004-Kernel_Non-Root/EvolutionX-17.0-20261205-shiba-12.5-Unofficial.zip.part01",
+          "size": 1288490188,
+          "sha256": "23f134831db9e83ff28a02221d4d2d45e357a8562c1778cacccc3054224504cc"
+        },
+        {
+          "name": "EvolutionX-17.0-20261205-shiba-12.5-Unofficial.zip.part02",
+          "url": "https://github.com/leegarchat/device_google_build/releases/download/EvolutionX-17.0-20261205-shiba-12.5-Unofficial-215004-Kernel_Non-Root/EvolutionX-17.0-20261205-shiba-12.5-Unofficial.zip.part02",
+          "size": 642248428,
+          "sha256": "49bda40eb6aa09b129804b5e9e62a289f0e032ba2bf47394b9756e43d0d3f14f"
+        }
+      ]
+    },
+    {
+      "changelog_url": "https://github.com/leegarchat/device_google_build/raw/refs/heads/lineage-24.0-leegar-evox/docs/en/CHANGELOG.md",
+      "links": [
+        {
+          "title": "Source zuma",
+          "url": "https://github.com/leegarchat/android_device_google_zuma/tree/lineage-24.0-leegar-evox-cp3a",
+          "icon": "github"
+        },
+        {
+          "title": "Source shusky",
+          "url": "https://github.com/leegarchat/android_device_google_shusky/tree/lineage-24.0-leegar-evox-cp3a",
+          "icon": "github"
+        },
+        {
+          "title": "Source shiba",
+          "url": "https://github.com/leegarchat/proprietary_vendor_google_shiba/tree/lineage-24.0-leegar-evox-cp3a",
+          "icon": "github"
+        },
+        {
+          "title": "Mirror GDrive",
+          "url": "https://drive.google.com/drive/folders/1rG6jMRvROnTLtYhW9chQGumz4N9EXS1d?usp=drive_link",
+          "icon": "mirror"
+        }
+      ],
+      "maintainer": "LeeGarChat",
       "banner": "https://github.com/leegarchat/device_google_build/blob/lineage-24.0-leegar-evox/pics/evox_26.11.png?raw=true",
       "tag": "WildKSU Next",
       "id": "EvolutionX-17.0-20261126-shiba-12.4-Unofficial",

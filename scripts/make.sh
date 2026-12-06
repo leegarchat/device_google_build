@@ -753,9 +753,9 @@ with open(ota_json, 'w', encoding='utf-8') as f:
     json.dump(odata, f, indent=2, ensure_ascii=False)
 print('OK: %s обновлён, новый [0] id=%s' % (ota_json, new['id']))
 
-# --- наружу: переменные для bash ---
-print('TEG_REL=%s' % teg_rel)
-print('TAGVAL=%s' % tagval)
+# --- наружу: переменные для bash (значения в кавычках JSON — тег может содержать пробелы) ---
+print('TEG_REL=%s' % json.dumps(teg_rel))
+print('TAGVAL=%s' % json.dumps(tagval))
 PYEOF
 )
     PY_RC=$?
